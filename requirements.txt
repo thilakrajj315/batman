@@ -1,0 +1,5 @@
+pandas
+numpy
+python-telegram-bot
+# shoonyapy needs to be installed from GitLab:
+# pip install git+https://gitlab.com/algo2t/shoonyapy.git
