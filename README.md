@@ -69,6 +69,12 @@ python paper_trader.py
 
 The paper trader will fetch live market data from the Finvasia API, simulate the Batman strategy, and send you real-time notifications through your Telegram bot.
 
+#### d. Managing Overnight Positions
+
+The script is designed to manage positions overnight and across multiple sessions. It does this by saving the details of any open position to a `position.json` file. When you start the script, it will automatically load the position from this file and continue monitoring it.
+
+**Important:** Do not manually delete the `position.json` file while a trade is active, as this will cause the script to lose track of your open position. The script will automatically delete the file once the position is closed.
+
 ## Disclaimer
 
 This is not financial advice. The information provided in this repository is for educational purposes only. Trading in options involves a high level of risk and may not be suitable for all investors. Before trading, you should carefully consider your investment objectives, level of experience, and risk appetite.
