@@ -31,6 +31,21 @@ class TelegramBot:
         except Exception as e:
             print(f"Failed to send message to Telegram: {e}")
 
+    def send_file(self, file_path, caption=""):
+        """
+        Sends a file to the Telegram channel.
+        """
+        if not self.bot:
+            print("Telegram bot is not initialized.")
+            return
+
+        try:
+            with open(file_path, 'rb') as f:
+                self.bot.send_document(chat_id=self.chat_id, document=f, caption=caption)
+            print(f"Successfully sent file to Telegram: {file_path}")
+        except Exception as e:
+            print(f"Failed to send file to Telegram: {e}")
+
 if __name__ == '__main__':
     # Replace with your own bot token and chat ID
     # You can get a bot token by talking to the BotFather on Telegram.
