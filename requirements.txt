@@ -1,5 +1,6 @@
-pandas
+pandas==1.5.3
 numpy
 python-telegram-bot
-# shoonyapy needs to be installed from GitLab:
-# pip install git+https://gitlab.com/algo2t/shoonyapy.git
+openpyxl
+pyotp==2.7.0
+NorenRestApiPy==0.0.19
